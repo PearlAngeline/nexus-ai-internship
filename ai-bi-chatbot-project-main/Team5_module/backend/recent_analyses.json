@@ -1,0 +1,3967 @@
+{
+  "f2_user_20260407@example.com": [
+    {
+      "file_id": "df75bcd1eb79f1bf",
+      "dataset_name": "sample_5.csv",
+      "analyzed_at": "2026-04-07T00:56:11.054213",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "0522300bed1afc86",
+      "dataset_name": "sample_4.csv",
+      "analyzed_at": "2026-04-07T00:56:10.974209",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "a04b63bc8516c8e2",
+      "dataset_name": "sample_3.csv",
+      "analyzed_at": "2026-04-07T00:56:10.858204",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "4bf3bbebf4b47eb7",
+      "dataset_name": "sample_2.csv",
+      "analyzed_at": "2026-04-07T00:56:10.769204",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "9a55c15bdc38d3d0",
+      "dataset_name": "sample_1.csv",
+      "analyzed_at": "2026-04-07T00:56:10.655205",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "f3_user_20260407@example.com": [
+    {
+      "file_id": "4c7c66503836a00c",
+      "dataset_name": "Dataset_20260407_005739",
+      "analyzed_at": "2026-04-07T00:57:43.773709",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "1147af1a91fd2e79",
+      "dataset_name": "sample_data.csv",
+      "analyzed_at": "2026-04-07T00:57:27.084120",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final_features_20260407@example.com": [
+    {
+      "file_id": "fcb325a9c7513031",
+      "dataset_name": "Dataset_20260407_010718",
+      "analyzed_at": "2026-04-07T01:07:24.245739",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "e1100b3012561311",
+      "dataset_name": "sample_data.csv",
+      "analyzed_at": "2026-04-07T01:06:47.159531",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "fallback_case_20260407@example.com": [
+    {
+      "file_id": "c735eb611bf4df62",
+      "dataset_name": "temp_no_match.csv",
+      "analyzed_at": "2026-04-07T01:07:02.997733",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    }
+  ],
+  "rex91320@gmail.com": [
+    {
+      "file_id": "82994500faf2fd36",
+      "dataset_name": "Dataset_20260407_183705",
+      "analyzed_at": "2026-04-07T18:37:10.627425",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "1e5e1b543ed0fb9a",
+      "dataset_name": "Dataset_20260407_180630",
+      "analyzed_at": "2026-04-07T18:06:34.881989",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "3f7d98f18d3ad004",
+      "dataset_name": "Dataset_20260407_152122",
+      "analyzed_at": "2026-04-07T15:21:27.828390",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "08af5d68e07288e4",
+      "dataset_name": "retail_sales_dataset_custom.json",
+      "analyzed_at": "2026-04-07T15:07:41.547567",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "dbf3a3101b7705d8",
+      "dataset_name": "retail_sales_dataset.csv",
+      "analyzed_at": "2026-04-07T15:07:39.298403",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "copilot_test_20260407@example.com": [
+    {
+      "file_id": "474dfc0bed4b9fe9",
+      "dataset_name": "async_test_fixed",
+      "analyzed_at": "2026-04-07T11:25:12.615041",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "44f05a5cd22d95fc",
+      "dataset_name": "async_test",
+      "analyzed_at": "2026-04-07T11:23:10.914302",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "30c02d790e36569c",
+      "dataset_name": "team4_integration_2",
+      "analyzed_at": "2026-04-07T11:16:32.724101",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "2e0058287814a6eb",
+      "dataset_name": "team4_integration",
+      "analyzed_at": "2026-04-07T11:16:10.358777",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "ea64c905ac6abfec",
+      "dataset_name": "Dataset_20260407_111148",
+      "analyzed_at": "2026-04-07T11:11:52.976768",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "chatfix_20260407@example.com": [
+    {
+      "file_id": "988dd7332e64b2a5",
+      "dataset_name": "chatfix",
+      "analyzed_at": "2026-04-07T10:31:53.825895",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 7,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "autotest@example.com": [
+    {
+      "file_id": "f103f4e83deb7783",
+      "dataset_name": "mixed_case",
+      "analyzed_at": "2026-04-07T12:28:25.650147",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "c564d7ddd35dbf55",
+      "dataset_name": "sales_case",
+      "analyzed_at": "2026-04-07T12:28:24.990361",
+      "summary": {
+        "total_revenue": 425.0,
+        "average_order_value": 141.66666666666666,
+        "unique_customers": 2,
+        "total_orders": 3
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Forecasting error: single positional indexer is out-of-bounds",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "autotest2@example.com": [
+    {
+      "file_id": "2513bf85c748f251",
+      "dataset_name": "ds",
+      "analyzed_at": "2026-04-07T12:29:12.494155",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "e9514db5c617d2e3",
+      "dataset_name": "ds",
+      "analyzed_at": "2026-04-07T12:29:12.188182",
+      "summary": {
+        "total_revenue": 350.0,
+        "average_order_value": 175.0,
+        "unique_customers": 2,
+        "total_orders": 2
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "formatcheck@example.com": [
+    {
+      "file_id": "7110a374cb925fdb",
+      "dataset_name": "subscription_billing_parquet",
+      "analyzed_at": "2026-04-07T12:31:24.761329",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "0cb82f0f0933e8e9",
+      "dataset_name": "subscription_billing_json",
+      "analyzed_at": "2026-04-07T12:31:24.677698",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "c78c528262af3556",
+      "dataset_name": "subscription_billing_xlsx",
+      "analyzed_at": "2026-04-07T12:31:24.592136",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "cb3895440242a6a0",
+      "dataset_name": "subscription_billing_csv",
+      "analyzed_at": "2026-04-07T12:31:24.412483",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "7a98346be528ebc3",
+      "dataset_name": "marketplace_orders_parquet",
+      "analyzed_at": "2026-04-07T12:31:24.322423",
+      "summary": {
+        "total_revenue": 2110.0,
+        "average_order_value": 351.6666666666667,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "qacheck@example.com": [
+    {
+      "file_id": "09645a70deb7f3c7",
+      "dataset_name": "subscription_billing.xlsx",
+      "analyzed_at": "2026-04-07T12:33:56.578160",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "2e6f4efe974eb18a",
+      "dataset_name": "subscription_billing.parquet",
+      "analyzed_at": "2026-04-07T12:33:56.419073",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "0d27d5f0ac469dea",
+      "dataset_name": "subscription_billing.json",
+      "analyzed_at": "2026-04-07T12:33:56.254014",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "bfb57951d48d633c",
+      "dataset_name": "subscription_billing.csv",
+      "analyzed_at": "2026-04-07T12:33:56.081871",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "880959455fb128f3",
+      "dataset_name": "retail_transactions.xlsx",
+      "analyzed_at": "2026-04-07T12:33:55.904215",
+      "summary": {
+        "total_revenue": 1386.44,
+        "average_order_value": 231.07333333333335,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "personalq@example.com": [
+    {
+      "file_id": "981aa880b7a912a5",
+      "dataset_name": "subscription_billing.xlsx",
+      "analyzed_at": "2026-04-07T12:35:56.454727",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "9b9032531ab1698a",
+      "dataset_name": "subscription_billing.parquet",
+      "analyzed_at": "2026-04-07T12:35:56.325728",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "0110d50bdfff98cf",
+      "dataset_name": "subscription_billing.json",
+      "analyzed_at": "2026-04-07T12:35:56.197681",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "56649eaf62967311",
+      "dataset_name": "subscription_billing.csv",
+      "analyzed_at": "2026-04-07T12:35:56.067621",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "506ba3cbce456fb2",
+      "dataset_name": "retail_transactions.xlsx",
+      "analyzed_at": "2026-04-07T12:35:55.959658",
+      "summary": {
+        "total_revenue": 1386.44,
+        "average_order_value": 231.07333333333335,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "deepaudit@example.com": [
+    {
+      "file_id": "34f45d1ce0ad69d3",
+      "dataset_name": "subscription_billing.csv",
+      "analyzed_at": "2026-04-07T12:38:48.710017",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "34f45d1ce0ad69d3",
+      "dataset_name": "subscription_billing.csv",
+      "analyzed_at": "2026-04-07T12:38:48.536219",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "450e794634e43c70",
+      "dataset_name": "retail_transactions.csv",
+      "analyzed_at": "2026-04-07T12:38:48.273228",
+      "summary": {
+        "total_revenue": 1386.44,
+        "average_order_value": 231.07333333333335,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "450e794634e43c70",
+      "dataset_name": "retail_transactions.csv",
+      "analyzed_at": "2026-04-07T12:38:46.973035",
+      "summary": {
+        "total_revenue": 1386.44,
+        "average_order_value": 231.07333333333335,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "postfixaudit@example.com": [
+    {
+      "file_id": "604da53414ac8780",
+      "dataset_name": "subscription_billing.csv",
+      "analyzed_at": "2026-04-07T12:39:54.286657",
+      "summary": {
+        "total_revenue": null,
+        "average_order_value": null,
+        "unique_customers": null,
+        "total_orders": null
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "skipped",
+          "reason": "Required columns missing for KPI analysis",
+          "missing_columns": [
+            "Total Amount"
+          ]
+        },
+        "trends": {
+          "status": "skipped",
+          "reason": "Required columns missing for trend analysis",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category",
+            "Total Amount"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID",
+            "Total Amount"
+          ]
+        },
+        "forecast": {
+          "status": "skipped",
+          "reason": "Date and amount columns missing for forecasting",
+          "missing_columns": [
+            "Date",
+            "Total Amount"
+          ]
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID",
+            "Date",
+            "Total Amount"
+          ]
+        }
+      }
+    }
+  ],
+  "tejas_autotest@example.com": [
+    {
+      "file_id": "beb7240eeb9681e0",
+      "dataset_name": "Dataset.csv",
+      "analyzed_at": "2026-04-07T15:03:19.331446",
+      "summary": {
+        "total_revenue": 80800.5,
+        "average_order_value": 8.914441747572816,
+        "unique_customers": 0,
+        "total_orders": 9064
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "134ce677f07e7822",
+      "dataset_name": "Dataset.csv",
+      "analyzed_at": "2026-04-07T15:02:03.723102",
+      "summary": {
+        "total_revenue": 80800.5,
+        "average_order_value": 8.914441747572816,
+        "unique_customers": 0,
+        "total_orders": 9064
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "86156d5f0f1b478a",
+      "dataset_name": "Dataset.csv",
+      "analyzed_at": "2026-04-07T14:51:10.904452",
+      "summary": {
+        "total_revenue": 80800.5,
+        "average_order_value": 8.914441747572816,
+        "unique_customers": 0,
+        "total_orders": 9064
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "495556c3724d605d",
+      "dataset_name": "Dataset.csv",
+      "analyzed_at": "2026-04-07T14:37:48.190014",
+      "summary": {
+        "total_revenue": 80800.5,
+        "average_order_value": 8.914441747572816,
+        "unique_customers": 0,
+        "total_orders": 9064
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "file_id": "c79f5a8f32775960",
+      "dataset_name": "Dataset.csv",
+      "analyzed_at": "2026-04-07T14:28:35.901081",
+      "summary": {
+        "total_revenue": 80800.5,
+        "average_order_value": 8.914441747572816,
+        "unique_customers": 0,
+        "total_orders": 9064
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "skipped",
+          "reason": "Product/category columns missing for category analysis",
+          "missing_columns": [
+            "Product Category"
+          ]
+        },
+        "segmentation": {
+          "status": "skipped",
+          "reason": "Customer and amount columns missing for segmentation",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "skipped",
+          "reason": "Core columns plus demographic or product columns are required",
+          "missing_columns": [
+            "Customer ID"
+          ]
+        }
+      }
+    }
+  ],
+  "snapshot@example.com": [
+    {
+      "file_id": "b475036ac88332c6",
+      "dataset_name": "snapshot_full.csv",
+      "analyzed_at": "2026-04-07T15:15:50.435516",
+      "summary": {
+        "total_revenue": 1275.0,
+        "average_order_value": 212.5,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "c051178638b9f7fc",
+      "dataset_name": "snapshot_full.csv",
+      "analyzed_at": "2026-04-07T15:08:28.459333",
+      "summary": {
+        "total_revenue": 1275.0,
+        "average_order_value": 212.5,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "ec4896defba72343",
+      "dataset_name": "snapshot_full.csv",
+      "analyzed_at": "2026-04-07T14:52:14.697386",
+      "summary": {
+        "total_revenue": 1275.0,
+        "average_order_value": 212.5,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "d07692224416936f",
+      "dataset_name": "snapshot_full.csv",
+      "analyzed_at": "2026-04-07T14:37:02.367396",
+      "summary": {
+        "total_revenue": 1275.0,
+        "average_order_value": 212.5,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "f2afd40e76c28e6a",
+      "dataset_name": "snapshot_full.csv",
+      "analyzed_at": "2026-04-07T14:28:25.594202",
+      "summary": {
+        "total_revenue": 1275.0,
+        "average_order_value": 212.5,
+        "unique_customers": 5,
+        "total_orders": 6
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775555955@example.com": [
+    {
+      "file_id": "5f36912d84a446f5",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T15:29:16.435007",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775557386@example.com": [
+    {
+      "file_id": "7c6830ce414c505c",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T15:53:08.145401",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775557679@example.com": [
+    {
+      "file_id": "ba7f753079bbc85f",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T15:58:00.455398",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775558170@example.com": [
+    {
+      "file_id": "5ffc0b654344bddf",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T16:06:12.530605",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775558827@example.com": [
+    {
+      "file_id": "0c9f40beea8cdb7f",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T16:17:09.181150",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "team5_autotest@example.com": [
+    {
+      "file_id": "b805b84e776f95c7",
+      "dataset_name": "Dataset_20260407_163246",
+      "analyzed_at": "2026-04-07T16:32:51.235304",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "adc4d91955bbff9a",
+      "dataset_name": "synthetic_sales_500x5_20260407_162546.csv",
+      "analyzed_at": "2026-04-07T16:32:26.502487",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    },
+    {
+      "file_id": "147aec8a5d7156fb",
+      "dataset_name": "synthetic_sales_500x5_20260407_162546.csv",
+      "analyzed_at": "2026-04-07T16:32:24.875488",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "verify_1775559776@example.com": [
+    {
+      "file_id": "397c6e80526eed93",
+      "dataset_name": "synthetic_sales_500x5.csv",
+      "analyzed_at": "2026-04-07T16:32:57.532317",
+      "summary": {
+        "total_revenue": 440662.06000000006,
+        "average_order_value": 881.3241200000001,
+        "unique_customers": 130,
+        "total_orders": 500
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "runtime_20260407163746@example.com": [
+    {
+      "file_id": "f0159a0503895397",
+      "dataset_name": "Dataset_20260407_163750",
+      "analyzed_at": "2026-04-07T16:37:56.204097",
+      "summary": {
+        "total_revenue": 359004.0,
+        "average_order_value": 690.3923076923077,
+        "unique_customers": 180,
+        "total_orders": 520
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "fullcheck_1775560437@example.com": [
+    {
+      "file_id": "cd0679c5f2ddd2db",
+      "dataset_name": "runtime_fullcheck_20260407_164357.csv",
+      "analyzed_at": "2026-04-07T16:43:59.175250",
+      "summary": {
+        "total_revenue": 411159.0,
+        "average_order_value": 761.4055555555556,
+        "unique_customers": 210,
+        "total_orders": 540
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "cssfix_1775560793@example.com": [
+    {
+      "file_id": "c8c329495715a6f6",
+      "dataset_name": "css_cleanup_check_20260407_164953.csv",
+      "analyzed_at": "2026-04-07T16:50:00.725055",
+      "summary": {
+        "total_revenue": 157023.0,
+        "average_order_value": 523.41,
+        "unique_customers": 120,
+        "total_orders": 300
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "cssverify_1775560859@example.com": [
+    {
+      "file_id": "c599afd072c06fdb",
+      "dataset_name": "css_cleanup_check_20260407_164953.csv",
+      "analyzed_at": "2026-04-07T16:51:00.830591",
+      "summary": {
+        "total_revenue": 157023.0,
+        "average_order_value": 523.41,
+        "unique_customers": 120,
+        "total_orders": 300
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "plotintegrate_1775561161@example.com": [
+    {
+      "file_id": "7c57d3e1cda7ff12",
+      "dataset_name": "css_cleanup_check_20260407_164953.csv",
+      "analyzed_at": "2026-04-07T16:56:02.505981",
+      "summary": {
+        "total_revenue": 157023.0,
+        "average_order_value": 523.41,
+        "unique_customers": 120,
+        "total_orders": 300
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "arrangefix_1775561577@example.com": [
+    {
+      "file_id": "1e293fb1db285f82",
+      "dataset_name": "css_cleanup_check_20260407_164953.csv",
+      "analyzed_at": "2026-04-07T17:02:58.391303",
+      "summary": {
+        "total_revenue": 157023.0,
+        "average_order_value": 523.41,
+        "unique_customers": 120,
+        "total_orders": 300
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "demo1000_1775561759@example.com": [
+    {
+      "file_id": "d5b044850991b3a0",
+      "dataset_name": "demo_1000x8_20260407_170559.csv",
+      "analyzed_at": "2026-04-07T17:06:01.430232",
+      "summary": {
+        "total_revenue": 917506.0999999999,
+        "average_order_value": 917.5060999999998,
+        "unique_customers": 300,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775563506@example.com": [
+    {
+      "file_id": "71f29ae6b352b4d8",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:35:07.322075",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775563537@example.com": [
+    {
+      "file_id": "ad7ca41d282fa743",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:35:38.731956",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775563624@example.com": [
+    {
+      "file_id": "838bd6a2956eb120",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:37:05.063081",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775564237@example.com": [
+    {
+      "file_id": "c92886a09ca2ab5a",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:47:18.718176",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775564513@example.com": [
+    {
+      "file_id": "4dea47660221f6d7",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:51:54.101162",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775564711@example.com": [
+    {
+      "file_id": "b2c7837218bd10a3",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T17:55:12.497497",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "runtime-e2e@example.com": [
+    {
+      "file_id": "057c2bf3675a42c5",
+      "dataset_name": "runtime_custom_dataset",
+      "analyzed_at": "2026-04-07T18:27:40.239289",
+      "summary": {
+        "total_revenue": 3625.0,
+        "average_order_value": 241.66666666666666,
+        "unique_customers": 8,
+        "total_orders": 15
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "answers-only@example.com": [
+    {
+      "file_id": "7d9334db8e98e565",
+      "dataset_name": "answers_only_dataset",
+      "analyzed_at": "2026-04-07T18:35:03.813501",
+      "summary": {
+        "total_revenue": 3625.0,
+        "average_order_value": 241.66666666666666,
+        "unique_customers": 8,
+        "total_orders": 15
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "newkey-check@example.com": [
+    {
+      "file_id": "bd160262f88b5d7c",
+      "dataset_name": "new_key_answers_dataset",
+      "analyzed_at": "2026-04-07T18:40:19.785807",
+      "summary": {
+        "total_revenue": 3625.0,
+        "average_order_value": 241.66666666666666,
+        "unique_customers": 8,
+        "total_orders": 15
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "live-endpoint-check@example.com": [
+    {
+      "file_id": "0f6370bad505a20b",
+      "dataset_name": "live_dataset_check",
+      "analyzed_at": "2026-04-07T18:57:33.325068",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "live-endpoint-check2@example.com": [
+    {
+      "file_id": "11ad04dc6997ab5c",
+      "dataset_name": "live_dataset_check2",
+      "analyzed_at": "2026-04-07T19:01:00.361776",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "source-check@example.com": [
+    {
+      "file_id": "73cbb9149708b7f8",
+      "dataset_name": "source_check",
+      "analyzed_at": "2026-04-07T19:02:12.855131",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final-live-answers@example.com": [
+    {
+      "file_id": "e5d6660aa3e42847",
+      "dataset_name": "final_live_answers",
+      "analyzed_at": "2026-04-07T19:02:28.285089",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final-e2e-check@example.com": [
+    {
+      "file_id": "88dcdc360e108d1a",
+      "dataset_name": "final_full_backend_check",
+      "analyzed_at": "2026-04-07T19:09:09.465016",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "post-startup-smoke@example.com": [
+    {
+      "file_id": "59d0a2598e0c4ae6",
+      "dataset_name": "post_startup_smoke",
+      "analyzed_at": "2026-04-07T19:18:35.512151",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "fresh-report-run@example.com": [
+    {
+      "file_id": "a178baeaf7593131",
+      "dataset_name": "fresh_full_report_run",
+      "analyzed_at": "2026-04-07T19:36:44.566900",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "gemini-probe@example.com": [
+    {
+      "file_id": "015fe833096cd48d",
+      "dataset_name": "gemini_probe",
+      "analyzed_at": "2026-04-07T19:38:39.859122",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "inproc-probe@example.com": [
+    {
+      "file_id": "30b22ed8ccff542f",
+      "dataset_name": "inproc_probe",
+      "analyzed_at": "2026-04-07T19:39:13.925886",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "fresh-final-194025@example.com": [
+    {
+      "file_id": "7d743aad70ed2355",
+      "dataset_name": "fresh_report_gemini_run",
+      "analyzed_at": "2026-04-07T19:40:27.827279",
+      "summary": {
+        "total_revenue": 456000.0,
+        "average_order_value": 456.0,
+        "unique_customers": 1000,
+        "total_orders": 1000
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ],
+  "final.signoff.1775572322@example.com": [
+    {
+      "file_id": "c63701f4fe8138be",
+      "dataset_name": "final_signoff_dataset",
+      "analyzed_at": "2026-04-07T20:02:04.503297",
+      "summary": {
+        "total_revenue": 2612.95,
+        "average_order_value": 200.99615384615385,
+        "unique_customers": 6,
+        "total_orders": 13
+      },
+      "capabilities": {
+        "kpis": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "trends": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "top_categories": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "segmentation": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "forecast": {
+          "status": "completed",
+          "missing_columns": []
+        },
+        "churn_prediction": {
+          "status": "completed",
+          "missing_columns": []
+        }
+      }
+    }
+  ]
+}
