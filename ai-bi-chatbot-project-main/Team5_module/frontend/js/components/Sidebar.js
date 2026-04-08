@@ -82,6 +82,15 @@ export class Sidebar {
         <p class="sidebar-title">Navigation</p>
         <nav class="side-nav" aria-label="Primary views">
           ${navMarkup}
+
+          <!-- 🔥 Sign Out Button -->
+          <button
+            type="button"
+            class="side-nav-btn logout-btn"
+            data-action="logout"
+          >
+            Sign Out
+          </button>
         </nav>
       </aside>
     `;
@@ -108,6 +117,13 @@ export class Sidebar {
   }
 
   handleClick(event) {
+    // 🔥 Handle logout click
+    const logoutTrigger = event?.target?.closest?.("[data-action='logout']");
+    if (logoutTrigger) {
+      this.handleLogout();
+      return;
+    }
+
     const routeTrigger = event?.target?.closest?.("[data-route]");
     if (!routeTrigger) {
       return;
@@ -124,6 +140,28 @@ export class Sidebar {
 
     if (this.router && typeof this.router.navigate === "function") {
       this.router.navigate(targetRoute);
+    }
+  }
+
+  // 🔥 Logout function
+  async handleLogout() {
+    try {
+      await fetch("http://127.0.0.1:5000/api/auth/logout", {
+        method: "POST",
+        credentials: "include"
+      });
+
+      // Clear frontend state
+      localStorage.clear();
+
+      // Redirect to login
+      if (this.router && typeof this.router.navigate === "function") {
+        this.router.navigate("/auth");
+      }
+
+    } catch (error) {
+      console.error("Logout failed:", error);
+      this.toast.show("Logout failed. Try again.", { type: "error" });
     }
   }
 }
