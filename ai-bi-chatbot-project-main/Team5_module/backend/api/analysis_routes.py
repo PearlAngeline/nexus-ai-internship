@@ -134,6 +134,10 @@ def _enforce_analysis_authentication():
 
     Demo fallback can be explicitly enabled using ALLOW_DEMO_USER_FALLBACK.
     """
+    # Browser CORS preflight should not require authenticated cookies.
+    if request.method == 'OPTIONS':
+        return None
+
     endpoint = request.endpoint or ''
     if endpoint in PUBLIC_ANALYSIS_ENDPOINTS:
         return None
@@ -244,11 +248,33 @@ def _ensure_report_path(path):
         return None
 
     reports_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'reports'))
-    abs_path = os.path.abspath(path)
     allowed_prefix = reports_root + os.sep
-    if abs_path == reports_root or abs_path.startswith(allowed_prefix):
-        return abs_path
+
+    # Primary candidate: provided path as-is.
+    candidates = [os.path.abspath(path)]
+
+    # Legacy fallback: old absolute paths may point to another workspace root.
+    # In that case, keep only the filename and remap into current reports directory.
+    basename = os.path.basename(path)
+    if basename:
+        candidates.append(os.path.abspath(os.path.join(reports_root, basename)))
+
+    for candidate in candidates:
+        if candidate == reports_root or candidate.startswith(allowed_prefix):
+            return candidate
+
     return None
+
+
+def _build_report_download_name(report_id, report_entry):
+    """Build a stable and user-friendly PDF filename for downloads."""
+    dataset_name = report_entry.get('dataset_name') if isinstance(report_entry, dict) else None
+    safe_name = secure_filename(dataset_name or '')
+    if not safe_name:
+        safe_name = f"report_{report_id}"
+    if not safe_name.lower().endswith('.pdf'):
+        safe_name = f"{safe_name}.pdf"
+    return safe_name
 
 
 def _set_job_state(job_id, **updates):
@@ -1189,7 +1215,7 @@ def generate_report(file_id):
         add_report_to_user(user_id, report_info)
 
         preview_url = f"/api/analysis/report-preview/{report_id}"
-        download_pdf_url = f"/api/analysis/export/{file_id}/pdf"
+        download_pdf_url = f"/api/analysis/report-download/{report_id}/pdf"
         
         return jsonify({
             'success': True,
@@ -1254,6 +1280,109 @@ def preview_report(report_id):
         }), 500
 
 
+@analysis_bp.route('/report-download/<report_id>/<format>', methods=['GET'])
+def download_report(report_id, format):
+    """Download a saved report as PDF using persistent report metadata."""
+    try:
+        user_id = session.get('user_id')
+
+        if not user_id:
+            return jsonify({
+                'success': False,
+                'message': 'Not authenticated'
+            }), 401
+
+        output_format = (format or '').lower()
+        if output_format != 'pdf':
+            return jsonify({
+                'success': False,
+                'message': f'Invalid format: {output_format}. Use pdf only.'
+            }), 400
+
+        report_entry = _resolve_user_report(user_id, report_id)
+        if not report_entry:
+            return jsonify({
+                'success': False,
+                'message': 'Report not found'
+            }), 404
+
+        html_path = report_entry.get('html_file_path')
+        if not html_path:
+            base_path = report_entry.get('md_file_path') or report_entry.get('file_path', '')
+            if base_path:
+                html_path = os.path.splitext(base_path)[0] + '.html'
+
+        safe_html_path = _ensure_report_path(html_path)
+        if not safe_html_path or not os.path.exists(safe_html_path):
+            return jsonify({
+                'success': False,
+                'message': 'Report file not found'
+            }), 404
+
+        stored_pdf_path = _ensure_report_path(report_entry.get('pdf_file_path'))
+        derived_pdf_path = _ensure_report_path(os.path.splitext(safe_html_path)[0] + '.pdf')
+        cached_pdf_path = stored_pdf_path if stored_pdf_path and os.path.exists(stored_pdf_path) else derived_pdf_path
+
+        if cached_pdf_path and os.path.exists(cached_pdf_path):
+            return send_file(
+                cached_pdf_path,
+                mimetype='application/pdf',
+                as_attachment=True,
+                download_name=_build_report_download_name(report_id, report_entry)
+            )
+
+        with open(safe_html_path, 'r', encoding='utf-8') as source:
+            html_content = source.read()
+
+        base_name = os.path.splitext(os.path.basename(safe_html_path))[0]
+        pdf_result = report_generator.export_to_pdf(
+            html_content,
+            base_name,
+            user_info={'username': user_id},
+            chat_log=[]
+        )
+
+        if not pdf_result.get('success'):
+            return jsonify({
+                'success': False,
+                'message': pdf_result.get('message', 'PDF export failed')
+            }), 500
+
+        generated_pdf_path = _ensure_report_path(pdf_result.get('filepath'))
+        if not generated_pdf_path or not os.path.exists(generated_pdf_path):
+            return jsonify({
+                'success': False,
+                'message': 'Generated PDF file not found'
+            }), 500
+
+        try:
+            from auth.auth_handler import load_users, save_users
+
+            users = load_users()
+            user_reports = users.get(user_id, {}).get('reports', [])
+            for item in user_reports:
+                if item.get('report_id') == report_id:
+                    item['pdf_file_path'] = generated_pdf_path
+                    break
+            save_users(users)
+        except Exception:
+            # Do not fail download flow if metadata persistence fails.
+            pass
+
+        return send_file(
+            generated_pdf_path,
+            mimetype='application/pdf',
+            as_attachment=True,
+            download_name=_build_report_download_name(report_id, report_entry)
+        )
+
+    except Exception as e:
+        return jsonify({
+            'success': False,
+            'message': f'Report download error: {str(e)}'
+        }), 500
+
+
 @analysis_bp.route('/reports', methods=['GET'])
 def get_report_history():
     """List generated reports for the authenticated user."""
@@ -1284,7 +1413,7 @@ def get_report_history():
                 'dataset_name': item.get('dataset_name'),
                 'created_at': item.get('created_at'),
                 'preview_url': f"/api/analysis/report-preview/{report_id}",
-                'download_pdf_url': f"/api/analysis/export/{file_id}/pdf" if file_id else None,
+                'download_pdf_url': f"/api/analysis/report-download/{report_id}/pdf",
                 'download_format': 'pdf'
             })
 

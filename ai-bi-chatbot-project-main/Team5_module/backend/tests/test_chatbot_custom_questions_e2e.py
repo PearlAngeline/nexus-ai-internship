@@ -158,7 +158,7 @@ def test_chatbot_fallback_answers_broader_business_questions(client, write_datas
         ('Which region drives most sales?', 'top region by revenue'),
         ('Show monthly trend for my sales', 'monthly revenue trend'),
         ('Give me demographic split by gender', 'revenue by gender'),
-        ('give me a quick executive summary from this dataset', 'could not map that exact wording, but here are key signals'),
+        ('give me a quick executive summary from this dataset', 'complete analysis summary:'),
     ]
 
     for question, expected_snippet in checks:

@@ -29,5 +29,5 @@ def test_report_history_lists_generated_reports(client, full_mode_df, write_data
     target = next((item for item in reports if item.get("report_id") == report_id), None)
     assert target is not None
     assert target.get("file_id") == file_id
-    assert target.get("download_pdf_url") == f"/api/analysis/export/{file_id}/pdf"
+    assert target.get("download_pdf_url") == f"/api/analysis/report-download/{report_id}/pdf"
     assert target.get("preview_url") == f"/api/analysis/report-preview/{report_id}"

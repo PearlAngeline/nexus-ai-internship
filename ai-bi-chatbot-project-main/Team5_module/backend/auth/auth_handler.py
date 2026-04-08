@@ -137,6 +137,7 @@ def add_report_to_user(email, report_info):
         'file_path': report_info.get('file_path'),
         'md_file_path': report_info.get('md_file_path') or report_info.get('file_path'),
         'html_file_path': report_info.get('html_file_path'),
+        'pdf_file_path': report_info.get('pdf_file_path'),
         'dataset_name': report_info.get('dataset_name')
     })
     

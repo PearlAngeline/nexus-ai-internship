@@ -102,7 +102,18 @@ def create_app(config_name='development'):
     if not cors_origins:
         cors_origins = ['http://localhost:3000']
 
-    CORS(app, supports_credentials=supports_credentials, origins=cors_origins)
+    CORS(
+        app,
+        resources={
+            r"/api/*": {
+                'origins': cors_origins,
+                'supports_credentials': supports_credentials,
+                'allow_headers': ['Content-Type', 'Authorization'],
+                'methods': ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS']
+            }
+        },
+        supports_credentials=supports_credentials
+    )
     
     # Session configuration
     app.config['PERMANENT_SESSION_LIFETIME'] = config[config_name].PERMANENT_SESSION_LIFETIME

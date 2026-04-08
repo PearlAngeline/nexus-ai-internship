@@ -448,8 +448,9 @@ def main():
     print("|" + " "*58 + "|")
     print("+"+"="*58 + "+\n")
     
-    # Initialize client
-    csv_path = r"C:\Users\Tejas\Desktop\team9\ai-bi-chatbot-project-main\Team5_module\data\retail_sales_dataset.csv"
+    # Resolve default dataset from repo structure so folder renames do not break startup.
+    team5_root = Path(__file__).resolve().parent.parent
+    csv_path = str(team5_root / 'data' / 'retail_sales_dataset.csv')
     client = ChatbotClient(csv_path=csv_path)
     
     # Check if Flask is running

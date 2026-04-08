@@ -394,7 +394,30 @@ Provide a concise, data-driven answer. Use actual numbers from the data when ava
         """Check phrase match with token boundaries to avoid substring false positives."""
         if not text or not phrase:
             return False
-        return bool(re.search(rf'\b{re.escape(phrase)}\b', text))
+
+        normalized_text = self._normalize_text(text)
+        normalized_phrase = self._normalize_text(phrase)
+        if not normalized_text or not normalized_phrase:
+            return False
+
+        # Multi-word phrase: keep strict boundary matching.
+        if ' ' in normalized_phrase:
+            return bool(re.search(rf'\b{re.escape(normalized_phrase)}\b', normalized_text))
+
+        # Single-word phrase: allow common plural forms (product/products, category/categories).
+        base = re.escape(normalized_phrase)
+        if re.search(rf'\b{base}\b', normalized_text):
+            return True
+
+        if re.search(rf'\b{base}s\b', normalized_text):
+            return True
+
+        if normalized_phrase.endswith('y'):
+            plural_y = re.escape(normalized_phrase[:-1] + 'ies')
+            if re.search(rf'\b{plural_y}\b', normalized_text):
+                return True
+
+        return False
 
     def _pick_metric_column(self, question: str, numeric_cols):
         """Select the most relevant numeric metric column for aggregate questions."""
@@ -570,11 +593,11 @@ Provide a concise, data-driven answer. Use actual numbers from the data when ava
 
         if not parts:
             return (
-                "I could not map that question exactly. Please ask for revenue trends, top products, "
-                "customer segments, churn risk, or forecast."
+                "No concise summary is available yet. Please run analysis first, then ask about "
+                "revenue trends, top products, customer segments, churn risk, or forecast."
             )
 
-        return "Could not map that exact wording, but here are key signals: " + " ".join(parts)
+        return " ".join(parts)
     
     def _fallback_analysis(self, question: str, use_gemini: bool = True) -> Dict[str, Any]:
         """Fallback analysis - tries multiple strategies to answer"""
@@ -623,6 +646,18 @@ Provide a concise, data-driven answer. Use actual numbers from the data when ava
             'optimize',
             'action plan',
         )
+        asks_summary = has_any_phrase(
+            'summary',
+            'summarize',
+            'overview',
+            'insight',
+            'insights',
+            'key insight',
+            'key insights',
+            'complete analysis',
+            'analysis summary',
+            'executive summary',
+        )
 
         if has_any_phrase('who am i', 'what is my name', 'whats my name', 'my name'):
             return {
@@ -644,6 +679,15 @@ Provide a concise, data-driven answer. Use actual numbers from the data when ava
                 'intent': 'dataset_ops_query',
                 'confidence': 0.72,
                 'pipeline_source': 'fallback_dataset_ops'
+            }
+
+        if asks_summary:
+            return {
+                'success': True,
+                'answer': f"Analysis Result: Complete analysis summary: {self._build_fallback_data_summary()}",
+                'intent': 'analysis_summary_query',
+                'confidence': 0.76,
+                'pipeline_source': 'fallback_analysis'
             }
         
         response = "Analysis Result: "
