@@ -1,5 +1,6 @@
 import { stateManager as sharedStateManager } from "../core/StateManager.js";
 import { toast as sharedToast } from "./Toast.js";
+import { authService as sharedAuthService } from "../services/AuthService.js";
 
 const NAV_ITEMS = [
   { route: "/upload", label: "Upload", gate: "auth" },
@@ -13,6 +14,7 @@ export class Sidebar {
     this.router = options?.router || null;
     this.stateManager = options?.stateManager || sharedStateManager;
     this.toast = options?.toast || sharedToast;
+    this.authService = options?.authService || sharedAuthService;
     this.root = null;
     this.unsubscribe = null;
     this.boundClickHandler = this.handleClick.bind(this);
@@ -143,16 +145,10 @@ export class Sidebar {
     }
   }
 
-  // 🔥 Logout function
+  //  Logout function
   async handleLogout() {
     try {
-      await fetch("http://127.0.0.1:5000/api/auth/logout", {
-        method: "POST",
-        credentials: "include"
-      });
-
-      // Clear frontend state
-      localStorage.clear();
+      await this.authService.logout();
 
       // Redirect to login
       if (this.router && typeof this.router.navigate === "function") {

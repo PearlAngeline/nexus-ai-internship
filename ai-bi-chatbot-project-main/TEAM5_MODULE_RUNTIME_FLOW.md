@@ -273,7 +273,7 @@ From ai-bi-chatbot-project-main:
 cd Team5_module/backend
 python -m pip install -r requirements.txt
 python app.py
-run me:cd "c:\Users\Tejas\Desktop\team9\ai-bi-chatbot-project-main\Team5_module\backend"
+run me:cd c:\Users\Tejas\Desktop\team9\ai-bi-chatbot-project-main\Team5_module\backend
 python.exe -m pip install -r requirements.txt
 $env:FLASK_ENV="development"
 $env:FLASK_DEBUG="true"
@@ -293,7 +293,7 @@ python e2e_final.py
 ```powershell
 cd Team5_module/frontend
 python -m http.server 3000
-run me:cd "c:\Users\Tejas\Desktop\team9\ai-bi-chatbot-project-main\Team5_module\frontend"
+run me:cd c:\Users\Tejas\Desktop\team9\ai-bi-chatbot-project-main\Team5_module\frontend
 python.exe -m http.server 3001
 ```
 
